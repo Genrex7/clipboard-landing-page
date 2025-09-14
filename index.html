@@ -9,7 +9,7 @@
 			rel="icon"
 			type="image/png"
 			sizes="32x32"
-			href="./images/favicon-32x32.png"
+			href="./favicon-32x32.png"
 		/>
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -18,37 +18,237 @@
 			rel="stylesheet"
 		/>
 		<link rel="stylesheet" href="src/styles/style.css" />
+		<link rel="stylesheet" href="src/styles/queries.css" />
 
 		<title>Frontend Mentor | Clipboard landing page</title>
 	</head>
 	<body>
-		A history of everything you copy Clipboard allows you to track and organize
-		everything you copy. Instantly access your clipboard on all your devices.
-		Download for iOS Download for Mac Keep track of your snippets Clipboard
-		instantly stores any item you copy in the cloud, meaning you can access your
-		snippets immediately on all your devices. Our Mac and iOS apps will help you
-		organize everything. Quick Search Easily search your snippets by content,
-		category, web address, application, and more. iCloud Sync Instantly saves
-		and syncs snippets across all your devices. Complete History Retrieve any
-		snippets from the first moment you started using the app. Access Clipboard
-		anywhere Whether you`re on the go, or at your computer, you can access all
-		your Clipboard snippets in a few simple clicks. Supercharge your workflow
-		We`ve got the tools to boost your productivity. Create blacklists Ensure
-		sensitive information never makes its way to your clipboard by excluding
-		certain sources. Plain text snippets Remove unwanted formatting from copied
-		text for a consistent look. Sneak preview Quick preview of all snippets on
-		your Clipboard for easy access. Clipboard for iOS and Mac OS Available for
-		free on the App Store. Download for Mac or iOS, sync with iCloud and you`re
-		ready to start adding to your clipboard. Download for iOS Download for Mac
-		FAQs Contact Us Privacy Policy Press Kit Install Guide
+		<header>
+			<div class="header-top">
+				<img src="src/images/logo.svg" alt="Main logo" class="main-logo" />
+			</div>
+			<div class="header-bottom">
+				<h1 class="main-heading">A history of everything you copy</h1>
+				<p class="main-heading-text">
+					Clipboard allows you to track and organzie everything you copy.
+					Instantly access your clipboard on all your devices.
+				</p>
+				<div class="btn-content">
+					<button class="btn btn-ios">Download for iOS</button>
+					<button class="btn btn-mac">Download for Mac</button>
+				</div>
+			</div>
+		</header>
+
+		<main>
+			<section class="section-main">
+				<div class="main-content content--1">
+					<div class="top-section--1">
+						<h2>Keep track of your snippets</h2>
+						<p>
+							Clipboard Instantly stores any item you copy in the cloud, meaning
+							you can access your snippets immediately on all your devices. Our
+							Mac and iOS apps will help you organize everything.
+						</p>
+					</div>
+
+					<div class="bottom-section--1">
+						<img
+							src="src/images/image-computer.png"
+							alt="Computer image"
+							class="img img-computer"
+						/>
+						<div class="text-content">
+							<div class="text text1">
+								<h3>Quick Search</h3>
+								<p>
+									Easily search your snippets by content, category, web address,
+									application, and more.
+								</p>
+							</div>
+							<div class="text text2">
+								<h3>iCloud Sync</h3>
+								<p>
+									Instantly saves and syncs snippets across all your devices.
+								</p>
+							</div>
+							<div class="text text3">
+								<h3>Complete History</h3>
+								<p>
+									Retrieve any snippets from the first moment you started using
+									the app.
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="main-content content--2">
+					<div class="top-section--2">
+						<h2>Access Clipboard anywhere</h2>
+						<p>
+							Whether you're on the go, or at your computer, you can access all
+							your Clipboard snippets in a few simple clicks.
+						</p>
+					</div>
+
+					<div class="bottom-section--2">
+						<img
+							src="src/images/image-devices.png"
+							alt="Devices image"
+							class="img img-devices"
+						/>
+					</div>
+				</div>
+
+				<div class="main-content content--3">
+					<div class="top-section--3">
+						<h2>Supercharge your workflow</h2>
+						<p>We've got the tools to boast your productivity.</p>
+					</div>
+
+					<div class="bottom-section--3">
+						<div class="feature feature--1">
+							<div class="img-content">
+								<img
+									src="src/images/icon-blacklist.svg"
+									alt="Blacklists SVG icon"
+								/>
+							</div>
+							<div class="feature-text">
+								<h3>Create blacklists</h3>
+								<p>
+									Ensure sensitive information never makes its way to your
+									clipboard by excluding certain sources.
+								</p>
+							</div>
+						</div>
+
+						<div class="feature feature--2">
+							<div class="img-content">
+								<img src="src/images/icon-text.svg" alt="Plain text SVG icon" />
+							</div>
+							<div class="feature-text">
+								<h3>Plain text snippets</h3>
+								<p>
+									Remove unwanted formatting from copied text for a consistent
+									look.
+								</p>
+							</div>
+						</div>
+
+						<div class="feature feature--3">
+							<div class="img-content">
+								<img src="src/images/icon-preview.svg" alt="Preview SVG icon" />
+							</div>
+							<div class="feature-text">
+								<h3>Sneak preview</h3>
+								<p>
+									Quick preview of all snippets on your Clipboard for easy
+									access.
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="main-content content--4">
+					<img
+						src="src/images/logo-google.png"
+						alt="Google logo"
+						class="logo logo--1"
+					/>
+					<img
+						src="src/images/logo-ibm.png"
+						alt="IBM logo"
+						class="logo logo--2"
+					/>
+					<img
+						src="src/images/logo-microsoft.png"
+						alt="Microsoft logo"
+						class="logo logo--3"
+					/>
+					<img
+						src="src/images/logo-hp.png"
+						alt="HP logo"
+						class="logo logo--4"
+					/>
+					<img
+						src="src/images/logo-vector-graphics.png"
+						alt="Vector Graphics logo"
+						class="logo logo--5"
+					/>
+				</div>
+
+				<div class="main-content content--5">
+					<h2>Clipboard for iOS and Mac OS</h2>
+					<p>
+						Available for free on the App Store. Downloading for Mac or iOS,
+						sync with iCloud and your're ready to start adding to your
+						clipboard.
+					</p>
+					<div class="btn-content">
+						<button class="btn btn-ios">Download for iOS</button>
+						<button class="btn btn-mac">Download for Mac</button>
+					</div>
+				</div>
+			</section>
+		</main>
 
 		<footer>
-			<p class="attribution">
-				Challenge by
-				<a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
-					>Frontend Mentor</a
-				>. Coded by <a href="#">Your Name Here</a>.
-			</p>
+			<div class="top">
+				<div class="footer-left">
+					<div class="footer-section--1">
+						<img src="src/images/logo.svg" alt="Logo SVG" />
+					</div>
+					<div class="footer-section--2">
+						<a href="#" class="links link--1">FAQs</a>
+						<a href="#" class="links link--2">Contact Us</a>
+						<a href="#" class="links link--3">Privacy Policy</a>
+						<a href="#" class="links link--4">Press Kit</a>
+						<a href="#" class="links link--5">Install Guide</a>
+					</div>
+				</div>
+
+				<div class="footer-right">
+					<svg
+						xmlns="http://www.w3.org/2000/svg"
+						viewBox="0 0 448 512"
+						class="social facebook-svg"
+					>
+						<path
+							d="M64 32C28.7 32 0 60.7 0 96L0 416c0 35.3 28.7 64 64 64l98.2 0 0-145.8-52.8 0 0-78.2 52.8 0 0-33.7c0-87.1 39.4-127.5 125-127.5 16.2 0 44.2 3.2 55.7 6.4l0 70.8c-6-.6-16.5-1-29.6-1-42 0-58.2 15.9-58.2 57.2l0 27.8 83.6 0-14.4 78.2-69.3 0 0 145.8 129 0c35.3 0 64-28.7 64-64l0-320c0-35.3-28.7-64-64-64L64 32z"
+						/>
+					</svg>
+					<svg
+						xmlns="http://www.w3.org/2000/svg"
+						viewBox="0 0 448 512"
+						class="social x-svg"
+					>
+						<path
+							d="M357.2 48L427.8 48 273.6 224.2 455 464 313 464 201.7 318.6 74.5 464 3.8 464 168.7 275.5-5.2 48 140.4 48 240.9 180.9 357.2 48zM332.4 421.8l39.1 0-252.4-333.8-42 0 255.3 333.8z"
+						/>
+					</svg>
+					<svg
+						xmlns="http://www.w3.org/2000/svg"
+						viewBox="0 0 448 512"
+						class="social instagram-svg"
+					>
+						<path
+							d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"
+						/>
+					</svg>
+				</div>
+			</div>
+
+			<div class="bottom">
+				<p class="attribution">
+					Challenge by
+					<a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+						>Frontend Mentor</a
+					>. Coded by <a href="#">Deepak Kumar Meena</a>.
+				</p>
+			</div>
 		</footer>
 	</body>
 </html>
